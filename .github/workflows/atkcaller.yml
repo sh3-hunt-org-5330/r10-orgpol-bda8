@@ -1,0 +1,10 @@
+name: atkcaller
+on:
+  push:
+    branches: [atk]
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  c:
+    uses: sh3-hunt-org-5330/r10-orgpol-bda8/.github/workflows/target.yml@main
